@@ -1,0 +1,180 @@
+[2026-01-30T09:48:25.761870Z] START cmd=/Users/yb/Desktop/US_ASTANA/.venv/bin/python monitor_ais.py cwd=/Users/yb/Desktop/US_ASTANA
+2026-01-30 14:48:26,087 | INFO | AIS monitor started
+2026-01-30 14:48:33,705 | INFO | STATUS=N
+2026-01-30 14:50:20,768 | INFO | STATUS=N
+2026-01-30 14:52:08,068 | INFO | STATUS=N
+2026-01-30 14:53:56,024 | INFO | STATUS=N
+2026-01-30 14:55:43,598 | INFO | STATUS=N
+2026-01-30 14:57:30,175 | INFO | STATUS=N
+2026-01-30 14:59:16,744 | INFO | STATUS=N
+2026-01-30 15:01:12,820 | INFO | STATUS=N
+2026-01-30 15:02:59,930 | INFO | STATUS=N
+2026-01-30 15:04:47,746 | INFO | STATUS=N
+2026-01-30 15:06:35,474 | INFO | STATUS=N
+2026-01-30 15:08:23,221 | INFO | STATUS=N
+2026-01-30 15:10:10,919 | INFO | STATUS=N
+2026-01-30 15:11:57,443 | INFO | STATUS=N
+2026-01-30 15:13:45,200 | INFO | STATUS=N
+2026-01-30 15:15:31,975 | INFO | STATUS=N
+2026-01-30 15:17:19,024 | INFO | STATUS=N
+2026-01-30 15:19:06,693 | INFO | STATUS=N
+2026-01-30 15:20:54,806 | INFO | STATUS=N
+2026-01-30 15:22:42,516 | INFO | STATUS=N
+2026-01-30 15:24:29,024 | INFO | STATUS=N
+2026-01-30 15:26:18,664 | INFO | STATUS=N
+2026-01-30 15:28:05,689 | INFO | STATUS=N
+2026-01-30 15:29:52,879 | INFO | STATUS=N
+2026-01-30 15:31:40,529 | INFO | STATUS=N
+2026-01-30 15:33:28,209 | INFO | STATUS=N
+2026-01-30 15:35:15,637 | INFO | STATUS=N
+2026-01-30 15:37:03,452 | INFO | STATUS=N
+2026-01-30 15:38:51,209 | INFO | STATUS=N
+2026-01-30 15:40:38,940 | INFO | STATUS=N
+2026-01-30 15:42:26,579 | INFO | STATUS=N
+2026-01-30 15:44:13,264 | INFO | STATUS=N
+2026-01-30 15:46:10,389 | INFO | STATUS=N
+2026-01-30 15:47:58,186 | INFO | STATUS=N
+2026-01-30 15:49:45,947 | INFO | STATUS=N
+2026-01-30 15:51:33,445 | INFO | STATUS=N
+2026-01-30 15:53:21,142 | INFO | STATUS=N
+2026-01-30 15:55:08,630 | INFO | STATUS=N
+2026-01-30 15:56:56,300 | INFO | STATUS=N
+2026-01-30 15:58:42,562 | INFO | STATUS=N
+2026-01-30 16:00:30,104 | INFO | STATUS=N
+2026-01-30 16:02:16,485 | INFO | STATUS=N
+2026-01-30 16:04:04,081 | INFO | STATUS=N
+2026-01-30 16:05:51,864 | INFO | STATUS=N
+2026-01-30 16:07:38,752 | INFO | STATUS=N
+2026-01-30 16:09:26,117 | INFO | STATUS=N
+2026-01-30 16:11:17,857 | INFO | STATUS=N
+2026-01-30 16:13:05,260 | INFO | STATUS=N
+2026-01-30 16:14:53,470 | INFO | STATUS=N
+2026-01-30 16:16:41,105 | INFO | STATUS=N
+2026-01-30 16:18:28,528 | INFO | STATUS=N
+2026-01-30 16:20:16,031 | INFO | STATUS=N
+2026-01-30 16:22:02,928 | INFO | STATUS=N
+2026-01-30 16:23:49,999 | INFO | STATUS=N
+2026-01-30 16:25:37,378 | INFO | STATUS=N
+2026-01-30 16:27:24,716 | INFO | STATUS=N
+2026-01-30 16:29:12,057 | INFO | STATUS=N
+2026-01-30 16:31:13,191 | ERROR | CHECK_ERROR (worker): RuntimeError: Not logged in / session not established (bounced to sign_in).
+2026-01-30 16:31:13,192 | ERROR | WORKER_TRACEBACK:
+Traceback (most recent call last):
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 252, in _worker_check
+    status = check_status(headless=headless)
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 235, in check_status
+    raise RuntimeError("Not logged in / session not established (bounced to sign_in).")
+RuntimeError: Not logged in / session not established (bounced to sign_in).
+
+2026-01-30 16:31:13,591 | INFO | COOLDOWN=100s (ERROR)
+2026-01-30 16:34:40,999 | INFO | STATUS=N
+2026-01-30 16:36:28,763 | INFO | STATUS=N
+2026-01-30 16:38:16,342 | INFO | STATUS=N
+2026-01-30 16:40:03,888 | INFO | STATUS=N
+2026-01-30 16:41:50,389 | INFO | STATUS=N
+2026-01-30 16:43:37,826 | INFO | STATUS=N
+2026-01-30 16:45:25,286 | INFO | STATUS=N
+2026-01-30 16:47:12,827 | INFO | STATUS=N
+2026-01-30 16:49:00,231 | INFO | STATUS=N
+2026-01-30 16:50:47,916 | INFO | STATUS=N
+2026-01-30 16:52:34,626 | INFO | STATUS=N
+2026-01-30 16:54:21,279 | INFO | STATUS=N
+2026-01-30 16:56:13,246 | INFO | STATUS=N
+2026-01-30 16:58:00,615 | INFO | STATUS=N
+2026-01-30 16:59:47,636 | INFO | STATUS=N
+2026-01-30 17:01:35,199 | INFO | STATUS=N
+2026-01-30 17:03:23,057 | INFO | STATUS=N
+2026-01-30 17:05:10,633 | INFO | STATUS=N
+2026-01-30 17:06:58,164 | INFO | STATUS=N
+2026-01-30 17:08:46,285 | INFO | STATUS=N
+2026-01-30 17:10:33,423 | INFO | STATUS=N
+2026-01-30 17:12:21,112 | INFO | STATUS=N
+2026-01-30 17:14:08,630 | INFO | STATUS=N
+2026-01-30 17:16:16,863 | INFO | STATUS=N
+2026-01-30 17:18:03,882 | INFO | STATUS=N
+2026-01-30 17:19:51,685 | INFO | STATUS=N
+2026-01-30 17:21:39,433 | INFO | STATUS=N
+2026-01-30 17:23:26,334 | INFO | STATUS=N
+2026-01-30 17:25:13,936 | INFO | STATUS=N
+2026-01-30 17:27:01,653 | INFO | STATUS=N
+2026-01-30 17:28:49,128 | INFO | STATUS=N
+2026-01-30 17:30:36,844 | INFO | STATUS=N
+2026-01-30 17:32:24,552 | INFO | STATUS=N
+2026-01-30 17:34:11,823 | INFO | STATUS=N
+2026-01-30 17:36:31,508 | ERROR | CHECK_ERROR (worker): RuntimeError: Not logged in / session not established (bounced to sign_in).
+2026-01-30 17:36:31,508 | ERROR | WORKER_TRACEBACK:
+Traceback (most recent call last):
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 252, in _worker_check
+    status = check_status(headless=headless)
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 235, in check_status
+    raise RuntimeError("Not logged in / session not established (bounced to sign_in).")
+RuntimeError: Not logged in / session not established (bounced to sign_in).
+
+2026-01-30 17:36:32,081 | INFO | COOLDOWN=100s (ERROR)
+2026-01-30 17:39:59,218 | INFO | STATUS=N
+2026-01-30 17:41:47,624 | INFO | STATUS=N
+2026-01-30 17:43:34,740 | INFO | STATUS=N
+2026-01-30 17:45:21,833 | INFO | STATUS=N
+2026-01-30 17:47:08,978 | INFO | STATUS=N
+2026-01-30 17:48:55,563 | INFO | STATUS=N
+2026-01-30 17:50:43,537 | INFO | STATUS=N
+2026-01-30 17:52:31,182 | INFO | STATUS=N
+2026-01-30 17:54:18,434 | INFO | STATUS=N
+2026-01-30 17:56:22,751 | INFO | STATUS=N
+2026-01-30 17:58:10,340 | INFO | STATUS=N
+2026-01-30 17:59:57,425 | INFO | STATUS=N
+2026-01-30 18:01:45,034 | INFO | STATUS=N
+2026-01-30 18:03:32,741 | INFO | STATUS=N
+2026-01-30 18:05:19,806 | INFO | STATUS=N
+2026-01-30 18:07:07,495 | INFO | STATUS=N
+2026-01-30 18:08:55,041 | INFO | STATUS=N
+2026-01-30 18:10:43,312 | INFO | STATUS=N
+2026-01-30 18:12:30,593 | INFO | STATUS=N
+2026-01-30 18:14:17,694 | INFO | STATUS=N
+2026-01-30 18:16:11,289 | ERROR | CHECK_ERROR (worker): Error: Page.goto: net::ERR_ABORTED at https://ais.usvisa-info.com/ru-kz/niv/groups/24241542
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+2026-01-30 18:16:11,290 | ERROR | WORKER_TRACEBACK:
+Traceback (most recent call last):
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 252, in _worker_check
+    status = check_status(headless=headless)
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 223, in check_status
+    page.goto(DASHBOARD_URL, wait_until="domcontentloaded", timeout=60000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 9050, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_frame.py", line 153, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_ABORTED at https://ais.usvisa-info.com/ru-kz/niv/groups/24241542
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+
+2026-01-30 18:16:11,685 | INFO | COOLDOWN=100s (ERROR)
+2026-01-30 18:19:13,872 | INFO | Stopped by user (KeyboardInterrupt).

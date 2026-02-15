@@ -1,0 +1,85 @@
+[2026-01-25T17:28:21.466568Z] START cmd=/Users/yb/Desktop/US_ASTANA/.venv/bin/python monitor_ais.py cwd=/Users/yb/Desktop/US_ASTANA
+2026-01-25 22:28:21,852 | INFO | AIS monitor started
+2026-01-25 22:28:31,695 | INFO | STATUS=N
+2026-01-25 22:30:18,869 | INFO | STATUS=N
+2026-01-25 22:32:06,319 | INFO | STATUS=N
+2026-01-25 22:33:53,531 | INFO | STATUS=N
+2026-01-25 22:35:41,074 | INFO | STATUS=N
+2026-01-25 22:37:28,138 | INFO | STATUS=N
+2026-01-25 22:39:15,238 | INFO | STATUS=N
+2026-01-25 22:41:08,038 | INFO | STATUS=N
+2026-01-25 22:42:55,625 | INFO | STATUS=N
+2026-01-25 22:44:42,832 | INFO | STATUS=N
+2026-01-25 22:46:29,953 | INFO | STATUS=N
+2026-01-25 22:48:17,123 | INFO | STATUS=N
+2026-01-25 22:50:05,352 | INFO | STATUS=N
+2026-01-25 22:51:53,241 | INFO | STATUS=N
+2026-01-25 22:53:40,571 | INFO | STATUS=N
+2026-01-25 22:55:27,925 | INFO | STATUS=N
+2026-01-25 22:57:15,314 | INFO | STATUS=N
+2026-01-25 22:59:03,268 | INFO | STATUS=N
+2026-01-25 23:01:03,598 | INFO | STATUS=N
+2026-01-25 23:02:51,132 | INFO | STATUS=N
+2026-01-25 23:04:38,025 | INFO | STATUS=N
+2026-01-25 23:06:24,499 | INFO | STATUS=N
+2026-01-25 23:08:11,574 | INFO | STATUS=N
+2026-01-25 23:09:59,196 | INFO | STATUS=N
+2026-01-25 23:11:46,890 | INFO | STATUS=N
+2026-01-25 23:13:34,390 | INFO | STATUS=N
+2026-01-25 23:15:22,223 | INFO | STATUS=N
+2026-01-25 23:17:09,034 | INFO | STATUS=N
+2026-01-25 23:18:56,275 | INFO | STATUS=N
+2026-01-25 23:20:43,491 | INFO | STATUS=N
+2026-01-25 23:22:31,277 | INFO | STATUS=N
+2026-01-25 23:24:19,295 | INFO | STATUS=N
+2026-01-25 23:26:17,950 | INFO | STATUS=N
+2026-01-25 23:28:11,493 | INFO | STATUS=N
+2026-01-25 23:30:05,760 | ERROR | CHECK_ERROR (worker): Error: Page.goto: Navigation to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542" is interrupted by another navigation to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542"
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+2026-01-25 23:30:05,761 | ERROR | WORKER_TRACEBACK:
+Traceback (most recent call last):
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 252, in _worker_check
+    status = check_status(headless=headless)
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 223, in check_status
+    page.goto(DASHBOARD_URL, wait_until="domcontentloaded", timeout=60000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 9050, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_frame.py", line 153, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: Navigation to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542" is interrupted by another navigation to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542"
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+
+2026-01-25 23:30:06,115 | INFO | COOLDOWN=100s (ERROR)
+2026-01-25 23:33:36,232 | INFO | STATUS=N
+[2026-01-25T18:33:55.722626Z] STOP requested
+[2026-01-25T18:33:55.725352Z] STOPPED pid=2141

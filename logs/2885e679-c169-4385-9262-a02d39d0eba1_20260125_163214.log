@@ -1,0 +1,4 @@
+[2026-01-25T16:32:14.949493Z] START cmd=/Users/yb/Desktop/US_ASTANA/.venv/bin/python monitor_ais.py cwd=/Users/yb/Desktop/US_ASTANA
+2026-01-25 21:32:15,551 | INFO | AIS monitor started
+2026-01-25 21:32:24,250 | INFO | STATUS=N
+2026-01-25 21:34:52,569 | INFO | Stopped by user (KeyboardInterrupt).

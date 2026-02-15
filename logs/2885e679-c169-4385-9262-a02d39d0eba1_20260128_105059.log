@@ -1,0 +1,421 @@
+[2026-01-28T10:50:59.768197Z] START cmd=/Users/yb/Desktop/US_ASTANA/.venv/bin/python monitor_ais.py cwd=/Users/yb/Desktop/US_ASTANA
+2026-01-28 15:51:00,318 | INFO | AIS monitor started
+2026-01-28 15:51:14,969 | INFO | STATUS=N
+2026-01-28 15:53:03,000 | INFO | STATUS=N
+2026-01-28 15:54:50,711 | INFO | STATUS=N
+2026-01-28 15:56:38,572 | INFO | STATUS=N
+2026-01-28 15:58:26,445 | INFO | STATUS=N
+2026-01-28 16:00:14,951 | INFO | STATUS=N
+2026-01-28 16:02:01,767 | INFO | STATUS=N
+2026-01-28 16:03:48,873 | INFO | STATUS=N
+2026-01-28 16:05:37,002 | INFO | STATUS=N
+2026-01-28 16:07:24,844 | INFO | STATUS=N
+2026-01-28 16:09:11,523 | INFO | STATUS=N
+2026-01-28 16:11:12,361 | INFO | STATUS=N
+2026-01-28 16:12:59,413 | INFO | STATUS=N
+2026-01-28 16:14:46,540 | INFO | STATUS=N
+2026-01-28 16:16:34,393 | INFO | STATUS=N
+2026-01-28 16:18:21,626 | INFO | STATUS=N
+2026-01-28 16:20:08,902 | INFO | STATUS=N
+2026-01-28 16:21:55,603 | INFO | STATUS=N
+2026-01-28 16:23:43,350 | INFO | STATUS=N
+2026-01-28 16:25:31,391 | INFO | STATUS=N
+2026-01-28 16:27:18,449 | INFO | STATUS=N
+2026-01-28 16:29:05,703 | INFO | STATUS=N
+2026-01-28 16:30:56,246 | INFO | STATUS=N
+2026-01-28 16:32:44,405 | INFO | STATUS=N
+2026-01-28 16:34:32,199 | INFO | STATUS=N
+2026-01-28 16:36:19,947 | INFO | STATUS=N
+2026-01-28 16:38:07,432 | INFO | STATUS=N
+2026-01-28 16:39:54,609 | INFO | STATUS=N
+2026-01-28 16:41:42,385 | INFO | STATUS=N
+2026-01-28 16:43:29,721 | INFO | STATUS=N
+2026-01-28 16:45:17,403 | INFO | STATUS=N
+2026-01-28 16:47:05,131 | INFO | STATUS=N
+2026-01-28 16:48:52,952 | INFO | STATUS=N
+2026-01-28 16:50:41,012 | INFO | STATUS=N
+2026-01-28 16:52:27,897 | INFO | STATUS=N
+2026-01-28 16:54:15,797 | INFO | STATUS=N
+2026-01-28 16:56:22,647 | INFO | STATUS=N
+2026-01-28 16:58:13,128 | INFO | STATUS=N
+2026-01-28 17:00:03,733 | INFO | STATUS=N
+2026-01-28 17:01:55,560 | INFO | STATUS=N
+2026-01-28 17:03:46,499 | INFO | STATUS=N
+2026-01-28 17:05:37,719 | INFO | STATUS=N
+2026-01-28 17:07:26,701 | INFO | STATUS=N
+2026-01-28 17:09:15,264 | INFO | STATUS=N
+2026-01-28 17:11:18,656 | INFO | STATUS=N
+2026-01-28 17:13:07,301 | INFO | STATUS=N
+2026-01-28 17:14:56,050 | INFO | STATUS=N
+2026-01-28 17:16:45,269 | INFO | STATUS=N
+2026-01-28 17:18:33,103 | INFO | STATUS=N
+2026-01-28 17:20:20,480 | INFO | STATUS=N
+2026-01-28 17:22:09,122 | INFO | STATUS=N
+2026-01-28 17:23:56,180 | INFO | STATUS=N
+2026-01-28 17:25:44,545 | INFO | STATUS=N
+2026-01-28 17:27:32,386 | INFO | STATUS=N
+2026-01-28 17:29:20,079 | INFO | STATUS=N
+2026-01-28 17:31:11,818 | INFO | STATUS=N
+2026-01-28 17:32:59,823 | INFO | STATUS=N
+2026-01-28 17:34:47,207 | INFO | STATUS=N
+2026-01-28 17:36:34,684 | INFO | STATUS=N
+2026-01-28 17:47:34,549 | INFO | STATUS=N
+2026-01-28 17:49:22,345 | INFO | STATUS=N
+2026-01-28 17:51:16,688 | INFO | STATUS=N
+2026-01-28 17:53:04,330 | INFO | STATUS=N
+2026-01-28 17:54:50,819 | INFO | STATUS=N
+2026-01-28 17:56:38,663 | INFO | STATUS=N
+2026-01-28 17:58:26,117 | INFO | STATUS=N
+2026-01-28 18:00:14,738 | INFO | STATUS=N
+2026-01-28 18:02:02,707 | INFO | STATUS=N
+2026-01-28 18:03:50,487 | INFO | STATUS=N
+2026-01-28 18:05:40,549 | INFO | STATUS=N
+2026-01-28 18:07:29,952 | INFO | STATUS=N
+2026-01-28 18:09:19,102 | INFO | STATUS=N
+2026-01-28 18:11:22,196 | INFO | STATUS=N
+2026-01-28 18:13:09,730 | INFO | STATUS=N
+2026-01-28 18:14:57,736 | INFO | STATUS=N
+2026-01-28 18:16:46,164 | INFO | STATUS=N
+2026-01-28 18:18:34,097 | INFO | STATUS=N
+2026-01-28 18:20:22,048 | INFO | STATUS=N
+2026-01-28 18:22:10,529 | INFO | STATUS=N
+2026-01-28 18:23:58,142 | INFO | STATUS=N
+2026-01-28 18:25:46,112 | INFO | STATUS=N
+2026-01-28 18:27:33,847 | INFO | STATUS=N
+2026-01-28 18:29:22,497 | INFO | STATUS=N
+2026-01-28 18:31:18,723 | ERROR | CHECK_ERROR (worker): RuntimeError: Not logged in / session not established (bounced to sign_in).
+2026-01-28 18:31:18,724 | ERROR | WORKER_TRACEBACK:
+Traceback (most recent call last):
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 252, in _worker_check
+    status = check_status(headless=headless)
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 235, in check_status
+    raise RuntimeError("Not logged in / session not established (bounced to sign_in).")
+RuntimeError: Not logged in / session not established (bounced to sign_in).
+
+2026-01-28 18:31:19,104 | INFO | COOLDOWN=100s (ERROR)
+2026-01-28 18:34:47,712 | INFO | STATUS=N
+2026-01-28 18:36:37,065 | INFO | STATUS=N
+2026-01-28 18:38:25,002 | INFO | STATUS=N
+2026-01-28 18:40:13,078 | INFO | STATUS=N
+2026-01-28 18:42:00,785 | INFO | STATUS=N
+2026-01-28 18:43:49,175 | INFO | STATUS=N
+2026-01-28 18:45:36,338 | INFO | STATUS=N
+2026-01-28 18:47:23,945 | INFO | STATUS=N
+2026-01-28 18:49:11,826 | INFO | STATUS=N
+2026-01-28 18:51:04,134 | INFO | STATUS=N
+2026-01-28 18:52:51,949 | INFO | STATUS=N
+2026-01-28 18:54:39,933 | INFO | STATUS=N
+2026-01-28 18:56:28,081 | INFO | STATUS=N
+2026-01-28 18:58:15,881 | INFO | STATUS=N
+2026-01-28 19:00:02,917 | INFO | STATUS=N
+2026-01-28 19:01:50,441 | INFO | STATUS=N
+2026-01-28 19:03:37,950 | INFO | STATUS=N
+2026-01-28 19:05:25,229 | INFO | STATUS=N
+2026-01-28 19:07:13,335 | INFO | STATUS=N
+2026-01-28 19:09:02,296 | INFO | STATUS=N
+2026-01-28 19:10:56,881 | INFO | STATUS=N
+2026-01-28 19:12:45,316 | INFO | STATUS=N
+2026-01-28 19:14:33,382 | INFO | STATUS=N
+2026-01-28 19:16:23,354 | INFO | STATUS=N
+2026-01-28 19:18:11,304 | INFO | STATUS=N
+2026-01-28 19:19:58,391 | INFO | STATUS=N
+2026-01-28 19:21:46,041 | INFO | STATUS=N
+2026-01-28 19:23:33,647 | INFO | STATUS=N
+2026-01-28 19:25:21,528 | INFO | STATUS=N
+2026-01-28 19:27:19,437 | INFO | STATUS=N
+2026-01-28 19:29:06,508 | INFO | STATUS=N
+2026-01-28 19:31:03,530 | INFO | STATUS=N
+2026-01-28 19:33:41,725 | INFO | STATUS=N
+2026-01-28 19:36:31,239 | ERROR | CHECK_ERROR (worker): TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+2026-01-28 19:36:31,241 | ERROR | WORKER_TRACEBACK:
+Traceback (most recent call last):
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 252, in _worker_check
+    status = check_status(headless=headless)
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 223, in check_status
+    page.goto(DASHBOARD_URL, wait_until="domcontentloaded", timeout=60000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 9050, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_frame.py", line 153, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+
+2026-01-28 19:36:31,690 | INFO | COOLDOWN=100s (ERROR)
+2026-01-28 19:40:01,850 | INFO | STATUS=N
+2026-01-28 19:41:49,964 | INFO | STATUS=N
+2026-01-28 19:43:37,690 | INFO | STATUS=N
+2026-01-28 19:45:25,937 | INFO | STATUS=N
+2026-01-28 19:47:13,976 | INFO | STATUS=N
+2026-01-28 19:49:01,343 | INFO | STATUS=N
+2026-01-28 19:50:51,956 | INFO | STATUS=N
+2026-01-28 19:52:40,032 | INFO | STATUS=N
+2026-01-28 19:54:27,297 | INFO | STATUS=N
+2026-01-28 19:56:17,879 | INFO | STATUS=N
+2026-01-28 19:58:05,535 | INFO | STATUS=N
+2026-01-28 19:59:52,834 | INFO | STATUS=N
+2026-01-28 20:01:40,443 | INFO | STATUS=N
+2026-01-28 20:03:27,231 | INFO | STATUS=N
+2026-01-28 20:05:14,578 | INFO | STATUS=N
+2026-01-28 20:07:01,999 | INFO | STATUS=N
+2026-01-28 20:08:49,280 | INFO | STATUS=N
+2026-01-28 20:10:35,940 | INFO | STATUS=N
+2026-01-28 20:12:24,908 | INFO | STATUS=N
+2026-01-28 20:14:12,988 | INFO | STATUS=N
+2026-01-28 20:16:19,932 | INFO | STATUS=N
+2026-01-28 20:18:07,503 | INFO | STATUS=N
+2026-01-28 20:19:54,840 | INFO | STATUS=N
+2026-01-28 20:21:42,430 | INFO | STATUS=N
+2026-01-28 20:23:30,109 | INFO | STATUS=N
+2026-01-28 20:25:17,901 | INFO | STATUS=N
+2026-01-28 20:27:05,596 | INFO | STATUS=N
+2026-01-28 20:28:52,482 | INFO | STATUS=N
+2026-01-28 20:30:40,312 | INFO | STATUS=N
+2026-01-28 20:32:28,030 | INFO | STATUS=N
+2026-01-28 20:34:14,919 | INFO | STATUS=N
+2026-01-28 20:36:31,777 | ERROR | CHECK_ERROR (worker): RuntimeError: Not logged in / session not established (bounced to sign_in).
+2026-01-28 20:36:31,780 | ERROR | WORKER_TRACEBACK:
+Traceback (most recent call last):
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 252, in _worker_check
+    status = check_status(headless=headless)
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 235, in check_status
+    raise RuntimeError("Not logged in / session not established (bounced to sign_in).")
+RuntimeError: Not logged in / session not established (bounced to sign_in).
+
+2026-01-28 20:36:32,153 | INFO | COOLDOWN=100s (ERROR)
+2026-01-28 20:40:00,490 | INFO | STATUS=N
+2026-01-28 20:41:49,096 | INFO | STATUS=N
+2026-01-28 20:43:36,228 | INFO | STATUS=N
+2026-01-28 20:45:23,373 | INFO | STATUS=N
+2026-01-28 20:47:10,626 | INFO | STATUS=N
+2026-01-28 20:48:58,012 | INFO | STATUS=N
+2026-01-28 20:50:47,211 | INFO | STATUS=N
+2026-01-28 20:52:34,961 | INFO | STATUS=N
+2026-01-28 20:54:22,116 | INFO | STATUS=N
+2026-01-28 20:56:15,880 | ERROR | CHECK_ERROR (worker): Error: Page.goto: net::ERR_ABORTED at https://ais.usvisa-info.com/ru-kz/niv/groups/24241542
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+2026-01-28 20:56:15,881 | ERROR | WORKER_TRACEBACK:
+Traceback (most recent call last):
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 252, in _worker_check
+    status = check_status(headless=headless)
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 223, in check_status
+    page.goto(DASHBOARD_URL, wait_until="domcontentloaded", timeout=60000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 9050, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_frame.py", line 153, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_ABORTED at https://ais.usvisa-info.com/ru-kz/niv/groups/24241542
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+
+2026-01-28 20:56:16,331 | INFO | COOLDOWN=100s (ERROR)
+2026-01-28 20:59:43,612 | INFO | STATUS=N
+2026-01-28 21:01:38,387 | INFO | STATUS=N
+2026-01-28 21:03:25,589 | INFO | STATUS=N
+2026-01-28 21:05:13,506 | INFO | STATUS=N
+2026-01-28 21:07:01,747 | INFO | STATUS=N
+2026-01-28 21:08:49,079 | INFO | STATUS=N
+2026-01-28 21:10:36,502 | INFO | STATUS=N
+2026-01-28 21:12:24,430 | INFO | STATUS=N
+2026-01-28 21:14:11,589 | INFO | STATUS=N
+2026-01-28 21:16:18,747 | INFO | STATUS=N
+2026-01-28 21:18:05,630 | INFO | STATUS=N
+2026-01-28 21:19:53,891 | INFO | STATUS=N
+2026-01-28 21:21:41,383 | INFO | STATUS=N
+2026-01-28 21:23:28,889 | INFO | STATUS=N
+2026-01-28 21:25:15,908 | INFO | STATUS=N
+2026-01-28 21:27:03,032 | INFO | STATUS=N
+2026-01-28 21:28:50,474 | INFO | STATUS=N
+2026-01-28 21:30:38,202 | INFO | STATUS=N
+2026-01-28 21:32:26,594 | INFO | STATUS=N
+2026-01-28 21:34:13,554 | INFO | STATUS=N
+2026-01-28 21:36:10,936 | INFO | STATUS=N
+2026-01-28 21:37:58,725 | INFO | STATUS=N
+2026-01-28 21:39:45,692 | INFO | STATUS=N
+2026-01-28 21:41:35,555 | INFO | STATUS=N
+2026-01-28 21:43:22,985 | INFO | STATUS=N
+2026-01-28 21:45:10,090 | INFO | STATUS=N
+2026-01-28 21:46:57,755 | INFO | STATUS=N
+2026-01-28 21:48:45,658 | INFO | STATUS=N
+2026-01-28 21:50:32,989 | INFO | STATUS=N
+2026-01-28 21:52:20,696 | INFO | STATUS=N
+2026-01-28 21:54:07,889 | INFO | STATUS=N
+2026-01-28 21:56:26,991 | INFO | STATUS=N
+2026-01-28 21:58:14,882 | INFO | STATUS=N
+2026-01-28 22:00:02,533 | INFO | STATUS=N
+2026-01-28 22:01:51,224 | INFO | STATUS=N
+2026-01-28 22:03:38,989 | INFO | STATUS=N
+2026-01-28 22:05:26,245 | INFO | STATUS=N
+2026-01-28 22:07:12,780 | INFO | STATUS=N
+2026-01-28 22:09:00,748 | INFO | STATUS=N
+2026-01-28 22:10:50,806 | INFO | STATUS=N
+2026-01-28 22:12:38,854 | INFO | STATUS=N
+2026-01-28 22:14:26,446 | INFO | STATUS=N
+2026-01-28 22:16:16,433 | ERROR | CHECK_ERROR (worker): Error: Page.goto: net::ERR_ABORTED at https://ais.usvisa-info.com/ru-kz/niv/groups/24241542
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+2026-01-28 22:16:16,433 | ERROR | WORKER_TRACEBACK:
+Traceback (most recent call last):
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 252, in _worker_check
+    status = check_status(headless=headless)
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 223, in check_status
+    page.goto(DASHBOARD_URL, wait_until="domcontentloaded", timeout=60000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 9050, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_frame.py", line 153, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_ABORTED at https://ais.usvisa-info.com/ru-kz/niv/groups/24241542
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+
+2026-01-28 22:16:16,801 | INFO | COOLDOWN=100s (ERROR)
+2026-01-28 22:19:45,015 | INFO | STATUS=N
+2026-01-28 22:21:33,291 | INFO | STATUS=N
+2026-01-28 22:23:21,006 | INFO | STATUS=N
+2026-01-28 22:25:09,327 | INFO | STATUS=N
+2026-01-28 22:26:57,049 | INFO | STATUS=N
+2026-01-28 22:28:45,124 | INFO | STATUS=N
+2026-01-28 22:30:32,838 | INFO | STATUS=N
+2026-01-28 22:33:15,477 | INFO | STATUS=N
+2026-01-28 22:35:05,776 | INFO | STATUS=N
+2026-01-28 22:36:55,963 | INFO | STATUS=N
+2026-01-28 22:38:44,733 | INFO | STATUS=N
+2026-01-28 22:40:34,453 | INFO | STATUS=N
+2026-01-28 22:42:23,480 | INFO | STATUS=N
+2026-01-28 22:44:11,590 | INFO | STATUS=N
+2026-01-28 22:46:01,496 | ERROR | CHECK_ERROR (worker): Error: Page.goto: net::ERR_ABORTED at https://ais.usvisa-info.com/ru-kz/niv/groups/24241542
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+2026-01-28 22:46:01,497 | ERROR | WORKER_TRACEBACK:
+Traceback (most recent call last):
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 252, in _worker_check
+    status = check_status(headless=headless)
+  File "/Users/yb/Desktop/US_ASTANA/monitor_ais.py", line 223, in check_status
+    page.goto(DASHBOARD_URL, wait_until="domcontentloaded", timeout=60000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/sync_api/_generated.py", line 9050, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_frame.py", line 153, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/yb/Desktop/US_ASTANA/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_ABORTED at https://ais.usvisa-info.com/ru-kz/niv/groups/24241542
+Call log:
+  - navigating to "https://ais.usvisa-info.com/ru-kz/niv/groups/24241542", waiting until "domcontentloaded"
+
+
+2026-01-28 22:46:01,855 | INFO | COOLDOWN=100s (ERROR)
+2026-01-28 22:49:29,800 | INFO | STATUS=N
+[2026-01-28T17:50:00.675513Z] STOP requested
+[2026-01-28T17:50:00.678810Z] STOPPED pid=33984
